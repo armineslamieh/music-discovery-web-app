@@ -1,0 +1,221 @@
+body {
+    background-color: #3D3D3D;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+}
+
+.navbar {
+    background-color: #E6660A;
+    height: 5%;
+    width: 40%;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10rem;
+    margin-bottom: 55rem;
+    position: absolute;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.navbar a:hover {
+    transform: scale(1.2);
+    transition-duration: .5s;
+}
+
+.add-post {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#user-username, #user-password {
+    border-radius: 4px;
+    border-color: white;
+    background-color: #3D3D3D;
+    height: 40px;
+    width: 500px;
+    position: relative;
+    margin-top: 10px;
+    color: #D9D9D9;
+    margin-bottom: 10px;
+}
+
+#user-username:focus, #user-password:focus {
+    outline: none;
+}
+
+#user-username:hover, #user-password:hover {
+    transform: scale(1.09);
+    transition-duration: .5s;
+}
+
+#user-username::placeholder, #user-password::placeholder {
+    opacity: 0.5;
+    color: white;
+    padding-left: 5px;
+}
+
+.opinion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.opinion textarea {
+    width: 500px;
+    height: 100px;
+    border-color: white;
+    border-radius: 0.2rem;
+    background-color: #3D3D3D;
+    color: white;
+    font-family: 'Alumni Sans', sans-serif;
+}
+
+.opinion textarea:focus {
+    outline: none;
+}
+
+.opinion textarea:hover {
+    transform: scale(1.09);
+    transition-duration: .5s;
+}
+
+.opinion textarea::placeholder {
+    opacity: 0.5;
+    color: white;
+    padding-left: 5px;
+    padding-top: 5px;
+    font-family: 'Alumni Sans', sans-serif;
+}
+
+.opinion label {
+    color: white;
+}
+
+.add-post-submit-button {
+    border-radius: 4px;
+    background-color: #E6660A;
+    border: none;
+    height: 40px;
+    width: 506px;
+    position: relative;
+    margin-top: 10px;
+    color: white;
+    font-weight: bolder;
+}
+
+.add-post-submit-button:hover {
+    transform: scale(1.06);
+    transition-duration: .5s;
+}
+
+#genre-select {
+    border-radius: 4px;
+    border-color: white;
+    background-color: #3D3D3D;
+    height: 40px;
+    width: 500px;
+    position: relative;
+    margin-top: 10px;
+    color: white;
+}
+
+#genre-select:focus {
+    outline: none;
+}
+
+#genre-select:hover {
+    transform: scale(1.09);
+    transition-duration: .5s;
+}
+
+.track-search {
+    position: relative;
+    width: 300px;
+    margin-top: 60px;
+    margin-bottom: 50px;
+}
+
+#track-search-input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    background-color: #3D3D3D;
+    color: white;
+}
+
+.track-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #3D3D3D;
+    border: 1px solid #E6660A;
+    border-radius: 4px;
+    max-height: 150px;
+    overflow-y: auto;
+    z-index: 1000;
+    display: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.track-list li {
+    padding: 8px;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.3s;
+}
+
+.track-list li:hover {
+    background-color: #E6660A;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        width: 80%;
+        flex-direction: column;
+        gap: 1rem;
+        height: 10vh;
+    }
+
+    #user-username, #user-password, .opinion textarea, #genre-select, .add-post-submit-button {
+        width: 90%;
+        max-width: 350px;
+    }
+
+    .track-search {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    .navbar a {
+        font-size: 1rem;
+
+    }
+
+    #user-username, #user-password, .opinion textarea, #genre-select, .add-post-submit-button {
+        width: 95%;
+        max-width: 300px;
+    }
+
+    .track-search {
+        width: 90%;
+    }
+}
+

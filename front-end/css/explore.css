@@ -1,0 +1,170 @@
+body {
+    background-color: #3D3D3D;
+    font-family: 'Alumni Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.navbar {
+    background-color: #E6660A;
+    height: 70px;
+    width: 40%;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    gap: 10rem;
+    margin-top: 50px;
+    position: relative;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.navbar a:hover {
+    transform: scale(1.2);
+    transition-duration: .5s;
+}
+
+.fields {
+    display: flex;
+    flex-direction: row;
+    gap: 25rem;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+    margin-bottom: 10rem;
+}
+
+.fields select {
+    border: none;
+    border-radius: 5px;
+    width: 300%;
+    height: 100%;
+    color: #3D3D3D;
+    outline: none;
+    font-size: 1rem;
+    background-color: white;
+}
+
+
+#genre-select, #sort-select {
+    border-radius: 4px;
+    border-color: white;
+    background-color: #3D3D3D;
+    height: 40px;
+    width: 300px;
+    position: relative;
+    margin-top: 10px;
+    color: white;
+}
+
+#genre-select:focus {
+    outline: none;
+}
+
+#genre-select:hover {
+    transform: scale(1.09);
+    transition-duration: .5s;
+}
+#sort-select:focus {
+    outline: none;
+}
+
+#sort-select:hover {
+    transform: scale(1.09);
+    transition-duration: .5s;
+}
+
+.posts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin-top: 20px;
+    padding: 0 20px;
+    justify-items: center;
+}
+
+.post {
+    background-color: #444;
+    border-radius: 10px;
+    padding: 20px;
+    width: 100%;
+    max-width: 350px;
+    color: white;
+    box-sizing: border-box;
+}
+
+.post img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.post iframe {
+    width: 100%;
+    height: 80px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+.post .user-name {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+.post .separator {
+    width: 100%;
+    border: 0.5px solid #E6660A;
+    margin: 10px 0;
+}
+
+.post .user-message {
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+.post .buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.post .buttons button {
+    background-color: #E6660A;
+    border: none;
+    border-radius: 5px;
+    padding: 5px 10px;
+    color: white;
+    cursor: pointer;
+}
+
+.post .buttons button:hover {
+    background-color: #D95C00;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 1rem;
+        height: 10vh;
+    }
+
+    .fields {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .posts {
+        grid-template-columns: 1fr;
+    }
+}
