@@ -48,6 +48,7 @@ Then open:
 http://localhost:8080
 
 Screenshot
+![Tracks](/screenshots/tracks.png)
 
 What I Learned:
 Building a full-stack app with a static frontend and Express backend
